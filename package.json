@@ -1,0 +1,14 @@
+{
+  "name": "bottle-mockup-studio",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @bdp/mockup-engine && npm run build -w studio",
+    "dev": "npm run build -w @bdp/mockup-engine && npm run dev -w studio",
+    "lint": "npm run lint -w studio"
+  }
+}

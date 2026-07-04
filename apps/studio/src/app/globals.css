@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;1,300&family=DM+Sans:wght@300;400;500&family=Inter:wght@400;500&family=Playfair+Display:wght@400;500&display=swap");
+
+:root {
+  --ink: #faf8f5;
+  --ink-dim: #9e8f83;
+  --ink-faint: #4a4540;
+  --accent: #c9b8a8;
+  --bg: #1c1a17;
+  --panel: #2a2723;
+  --border: #4a4540;
+  --font-display: "Cormorant", Georgia, serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+
+.studio-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+@media (min-width: 1024px) {
+  .studio-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  }
+}
+
+input[type="range"] {
+  accent-color: var(--accent);
+}
+
+.hidden {
+  display: none;
+}
